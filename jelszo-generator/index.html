@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'">
+<title>Jelszógenerátor</title>
+<link rel="canonical" href="https://aliasonline.hu/tudastar/jelszo-generator.html">
+<link rel="stylesheet" href="../stilus.css">
+</head>
+<body>
+<h1>Jelszógenerátor</h1>
+<p>Erős, véletlen jelszó a megadott hosszal. A jelszó a böngészőben készül a Web Crypto véletlenszám-generátorral, semmit nem küld el.</p>
+<section class="pg" aria-labelledby="pg-h">
+<h2 id="pg-h">Az Ön új jelszava</h2>
+<p><output id="pg-out" class="pg-out" aria-live="polite">A generátorhoz JavaScript kell.</output></p>
+<p class="pg-actions"><button type="button" class="btn solid" id="pg-new">Új jelszó</button><button type="button" class="btn ghost" id="pg-copy">Másolás</button></p>
+<p id="pg-info" class="pg-info"></p>
+<fieldset class="pg-opts"><legend>Beállítások</legend>
+<label for="pg-len">Hossz: <input type="range" id="pg-len" min="8" max="40" value="16"> <span id="pg-lenv">16</span> karakter</label>
+<label><input type="checkbox" id="pg-low" checked> kisbetű (a–z)</label>
+<label><input type="checkbox" id="pg-up" checked> nagybetű (A–Z)</label>
+<label><input type="checkbox" id="pg-num" checked> szám (0–9)</label>
+<label><input type="checkbox" id="pg-sym" checked> írásjel (! # % + = ? @)</label>
+<label><input type="checkbox" id="pg-amb" checked> hasonló karakterek nélkül (0 és O, 1, l és I)</label>
+</fieldset>
+</section>
+<footer><p>Élő változat, magyarázattal: <a href="https://aliasonline.hu/tudastar/jelszo-generator.html">https://aliasonline.hu/tudastar/jelszo-generator.html</a><br>ALIAS – Digitális nyugalom · <a href="https://aliasonline.hu">aliasonline.hu</a> · MIT-licenc</p></footer>
+<script src="eszkoz.js"></script>
+</body>
+</html>
